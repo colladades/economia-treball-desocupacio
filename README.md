@@ -7,8 +7,8 @@ En aquest projecte trobarem fonts de dades relacionades amb economia, treball i 
 
 | Activitat | Descripció |
 | --- | --- |
-| [Excursió de Datasets](./#excursió-de-datasets) | Farem una primera cerca de datasets rellevants per al problema. Això ens permetrà entendre amb quina informació comptem i informarà les primeres missions a fer. |
-| [Selecció del conjunt de dades i preguntes a respondre](./#selecció-de-datasets) | Seleccionarem uns quants datasets per començar. Junts els explorarem amb codi i triarem quines històries o informació podem generar amb aquests. Després d'aquest pas, tindrem clar quines visualitzacions voldrem fer. |
+| [Excursió de Datasets](https://github.com/colladades/economia-treball-desocupacio/edit/main/README.md#excursi%C3%B3-de-datasets) | Farem una primera cerca de datasets rellevants per al problema. Això ens permetrà entendre amb quina informació comptem i informarà les primeres missions a fer. |
+| [Selecció del conjunt de dades i preguntes a respondre](https://github.com/colladades/economia-treball-desocupacio/edit/main/README.md#selecci%C3%B3-de-datasets) | Seleccionarem uns quants datasets per començar. Junts els explorarem amb codi i triarem quines històries o informació podem generar amb aquests. Després d'aquest pas, tindrem clar quines visualitzacions voldrem fer. |
 | Neteja i Codi | En aquesta etapa, farem servir codi per normalitzar els datasets i escriure les funcions que ens serviran per preparar les nostres visualitzacions. També farem servir eines per visualitzar. |
 | Presentació d´informació | En aquesta etapa ja tindrem les gràfiques. Les convertirem en la primera història de dades feta amb les nostres dades generades. |
 
