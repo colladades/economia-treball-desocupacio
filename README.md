@@ -1,5 +1,7 @@
 # Anàlisi de treball economia i treball a Catalunya
 
+### ⚠️ Repositori migrat a [GitLab](https://gitlab.com/colladades/economia-treball-desocupacio) 🦊✨
+
 Espanya té una taxa de desocupació del 10,8%. Aquest projecte cerca fer una exploració de dades sobre l'economia i el perfil de les persones a l'atur a Catalunya comparada amb altres comunitats, i amb altres províncies a altres països, per explorar-ne les causes i identificar possibles estratègies econòmiques per combatre'l.
 
 ## Objectius
